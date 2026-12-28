@@ -1,0 +1,14 @@
+
+[project]
+name = "mcp-weather-assistant"
+version = "0.1.0"
+description = "AI weather assistant using MCP, Google Gemini, and Playwright"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mcp>=1.27.0",
+    "python-dotenv>=1.2.2",
+    "playwright>=1.44.0",
+    "google-genai>=3.12.0",
+    "httpx>=0.28.1",
+]
