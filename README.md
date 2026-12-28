@@ -7,6 +7,7 @@ This project is an AI-powered weather assistant built with the Model Context Pro
 The assistant uses Google Gemini as its language model and connects to independent MCP servers to retrieve weather information.
 
 The project supports:
+
 - Weather information and forecasts for the United States using the National Weather Service API.
 - Weather information and forecasts for Israel using browser automation with Playwright and the Weather2day website.
 - Retrieving current weather, hourly forecasts, and weekly forecasts from the available Israeli forecast sources.
@@ -32,7 +33,7 @@ The project supports:
 
 ## Requirements
 
-- Python
+- Python 3.13 or higher
 - uv
 - A Google Gemini API key
 
@@ -41,23 +42,28 @@ The project supports:
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
-   cd project-template
+   git clone https://github.com/yehudit5700/2.-mcp-weather-assistant.git
    ```
 
-2. Install dependencies:
+2. Navigate to the project directory:
+
+   ```bash
+   cd 2.-mcp-weather-assistant
+   ```
+
+3. Install dependencies:
 
    ```bash
    uv sync
    ```
 
-3. Install the Playwright Chromium browser:
+4. Install the Playwright Chromium browser:
 
    ```bash
    uv run playwright install chromium
    ```
 
-4. Create a `.env` file in the project root and add your Gemini API key:
+5. Create a `.env` file in the project root and add your Gemini API key:
 
    ```env
    GEMINI_API_KEY=your_api_key_here
